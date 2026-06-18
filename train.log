@@ -1,0 +1,814 @@
+nohup: ignoring input
+ Scaler 已保存至: /root/autodl-tmp/LLM4Weather/my_dataset/scalers.pkl
+📦 Loading train files:   0%|                                                                                                                                                                        | 0/11 [00:00<?, ?it/s]📦 Loading train files:   9%|██████████████▌                                                                                                                                                 | 1/11 [00:00<00:01,  9.91it/s]📦 Loading train files:  27%|███████████████████████████████████████████▋                                                                                                                    | 3/11 [00:00<00:00, 11.11it/s]📦 Loading train files:  45%|████████████████████████████████████████████████████████████████████████▋                                                                                       | 5/11 [00:00<00:00, 14.10it/s]📦 Loading train files:  64%|█████████████████████████████████████████████████████████████████████████████████████████████████████▊                                                          | 7/11 [00:00<00:00, 15.97it/s]📦 Loading train files:  82%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▉                             | 9/11 [00:00<00:00, 16.75it/s]📦 Loading train files: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 11/11 [00:00<00:00, 14.66it/s]📦 Loading train files: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 11/11 [00:00<00:00, 14.48it/s]
+📦 Loading vali files:   0%|                                                                                                                                                                          | 0/3 [00:00<?, ?it/s]📦 Loading vali files:  67%|████████████████████████████████████████████████████████████████████████████████████████████████████████████                                                      | 2/3 [00:00<00:00, 11.66it/s]📦 Loading vali files: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 3/3 [00:00<00:00, 15.52it/s]
+ERROR 1: PROJ: proj_create_from_database: Open of /root/miniconda3/share/proj failed
+/root/autodl-tmp/LLM4Weather/models/llama_timellm.py:127: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  lat = torch.as_tensor(meta_info['lat'].values, dtype=torch.float32, device=batch_x.device).unsqueeze(-1)
+一个 batch 加载成功：
+   输入特征 batch_x.shape: torch.Size([4, 1024, 9])
+   预测特征 batch_x_gt.shape: torch.Size([4, 1024, 9])
+  时间戳 batch_x_mark.shape: torch.Size([4, 1024, 5])
+  掩码标记 batch_mask.shape: torch.Size([4, 1024])
+  文件名: Rio_lat-22.9068-lon-43.1729_start2024-12-01_end2025-12-01.csv, 经纬度: (-22.9068, -43.1729)
+开始训练
+  [Batch 10/29] Avg Loss: 0.646120 | Elapsed: 8.6s | Remaining: 16.4s
+  [Batch 20/29] Avg Loss: 0.523614 | Elapsed: 16.8s | Remaining: 7.6s
+Epoch 1/200 | Time: 26.4s | Train Loss: 0.467143 | Vali Loss: 0.305407 | R2: 0.8006 | LR: 1.00e-04
+ Best model saved at epoch 1 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.277241 | Elapsed: 8.3s | Remaining: 15.8s
+  [Batch 20/29] Avg Loss: 0.248404 | Elapsed: 16.7s | Remaining: 7.5s
+Epoch 2/200 | Time: 26.5s | Train Loss: 0.232928 | Vali Loss: 0.148983 | R2: 0.9417 | LR: 1.00e-04
+ Best model saved at epoch 2 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.181253 | Elapsed: 8.4s | Remaining: 16.0s
+  [Batch 20/29] Avg Loss: 0.176308 | Elapsed: 16.9s | Remaining: 7.6s
+Epoch 3/200 | Time: 26.7s | Train Loss: 0.171472 | Vali Loss: 0.146310 | R2: 0.9426 | LR: 1.00e-04
+ Best model saved at epoch 3 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.146185 | Elapsed: 8.5s | Remaining: 16.2s
+  [Batch 20/29] Avg Loss: 0.149767 | Elapsed: 17.0s | Remaining: 7.7s
+Epoch 4/200 | Time: 27.0s | Train Loss: 0.152925 | Vali Loss: 0.125575 | R2: 0.9534 | LR: 1.00e-04
+ Best model saved at epoch 4 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.148762 | Elapsed: 8.5s | Remaining: 16.1s
+  [Batch 20/29] Avg Loss: 0.148963 | Elapsed: 17.0s | Remaining: 7.7s
+Epoch 5/200 | Time: 27.0s | Train Loss: 0.147529 | Vali Loss: 0.143725 | R2: 0.9497 | LR: 1.00e-04
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.139683 | Elapsed: 8.7s | Remaining: 16.4s
+  [Batch 20/29] Avg Loss: 0.133593 | Elapsed: 17.3s | Remaining: 7.8s
+Epoch 6/200 | Time: 27.4s | Train Loss: 0.130274 | Vali Loss: 0.104703 | R2: 0.9665 | LR: 1.00e-04
+ Best model saved at epoch 6 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.127325 | Elapsed: 8.6s | Remaining: 16.3s
+  [Batch 20/29] Avg Loss: 0.128660 | Elapsed: 17.2s | Remaining: 7.8s
+Epoch 7/200 | Time: 27.3s | Train Loss: 0.126685 | Vali Loss: 0.081539 | R2: 0.9724 | LR: 1.00e-04
+ Best model saved at epoch 7 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.113555 | Elapsed: 8.5s | Remaining: 16.2s
+  [Batch 20/29] Avg Loss: 0.117966 | Elapsed: 17.1s | Remaining: 7.7s
+Epoch 8/200 | Time: 27.1s | Train Loss: 0.118687 | Vali Loss: 0.109611 | R2: 0.9612 | LR: 1.00e-04
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.124107 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.119120 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 9/200 | Time: 27.5s | Train Loss: 0.118657 | Vali Loss: 0.087058 | R2: 0.9719 | LR: 1.00e-04
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.118419 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.116888 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 10/200 | Time: 27.6s | Train Loss: 0.114106 | Vali Loss: 0.089288 | R2: 0.9701 | LR: 1.00e-04
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.109954 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.108830 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 11/200 | Time: 27.6s | Train Loss: 0.108388 | Vali Loss: 0.084429 | R2: 0.9718 | LR: 1.00e-04
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.107909 | Elapsed: 8.8s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.109160 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 12/200 | Time: 27.7s | Train Loss: 0.108991 | Vali Loss: 0.075734 | R2: 0.9740 | LR: 1.00e-04
+ Best model saved at epoch 12 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.104626 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.106084 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 13/200 | Time: 27.5s | Train Loss: 0.105017 | Vali Loss: 0.091104 | R2: 0.9707 | LR: 1.00e-04
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.108051 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.104608 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 14/200 | Time: 27.6s | Train Loss: 0.104028 | Vali Loss: 0.079535 | R2: 0.9735 | LR: 1.00e-04
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.109385 | Elapsed: 8.8s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.106605 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 15/200 | Time: 27.7s | Train Loss: 0.106980 | Vali Loss: 0.102695 | R2: 0.9664 | LR: 1.00e-04
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.123295 | Elapsed: 8.8s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.121985 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 16/200 | Time: 27.7s | Train Loss: 0.118717 | Vali Loss: 0.093149 | R2: 0.9690 | LR: 1.00e-04
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.110617 | Elapsed: 8.8s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.110601 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 17/200 | Time: 27.7s | Train Loss: 0.110555 | Vali Loss: 0.092561 | R2: 0.9700 | LR: 1.00e-04
+ No improvement. Early stop counter: 5/500
+  [Batch 10/29] Avg Loss: 0.115055 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.111352 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 18/200 | Time: 27.7s | Train Loss: 0.111340 | Vali Loss: 0.088635 | R2: 0.9714 | LR: 1.00e-04
+ No improvement. Early stop counter: 6/500
+  [Batch 10/29] Avg Loss: 0.114217 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.109870 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 19/200 | Time: 27.7s | Train Loss: 0.107053 | Vali Loss: 0.078985 | R2: 0.9743 | LR: 1.00e-04
+ No improvement. Early stop counter: 7/500
+  [Batch 10/29] Avg Loss: 0.110307 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.109894 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 20/200 | Time: 27.7s | Train Loss: 0.110175 | Vali Loss: 0.097569 | R2: 0.9681 | LR: 1.00e-04
+ No improvement. Early stop counter: 8/500
+  [Batch 10/29] Avg Loss: 0.111289 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.110140 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 21/200 | Time: 27.7s | Train Loss: 0.111736 | Vali Loss: 0.089501 | R2: 0.9700 | LR: 1.00e-04
+ No improvement. Early stop counter: 9/500
+  [Batch 10/29] Avg Loss: 0.118458 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.115636 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 22/200 | Time: 27.7s | Train Loss: 0.110553 | Vali Loss: 0.081118 | R2: 0.9727 | LR: 9.00e-05
+ No improvement. Early stop counter: 10/500
+  [Batch 10/29] Avg Loss: 0.096495 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.097280 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 23/200 | Time: 27.7s | Train Loss: 0.097660 | Vali Loss: 0.077564 | R2: 0.9740 | LR: 9.00e-05
+ No improvement. Early stop counter: 11/500
+  [Batch 10/29] Avg Loss: 0.102223 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.099729 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 24/200 | Time: 27.7s | Train Loss: 0.100901 | Vali Loss: 0.077417 | R2: 0.9742 | LR: 9.00e-05
+ No improvement. Early stop counter: 12/500
+  [Batch 10/29] Avg Loss: 0.097606 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.098123 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 25/200 | Time: 27.7s | Train Loss: 0.098275 | Vali Loss: 0.089050 | R2: 0.9710 | LR: 9.00e-05
+ No improvement. Early stop counter: 13/500
+  [Batch 10/29] Avg Loss: 0.105498 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.104102 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 26/200 | Time: 27.7s | Train Loss: 0.100443 | Vali Loss: 0.078023 | R2: 0.9745 | LR: 9.00e-05
+ No improvement. Early stop counter: 14/500
+  [Batch 10/29] Avg Loss: 0.100460 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.100519 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 27/200 | Time: 27.7s | Train Loss: 0.101010 | Vali Loss: 0.083630 | R2: 0.9725 | LR: 9.00e-05
+ No improvement. Early stop counter: 15/500
+  [Batch 10/29] Avg Loss: 0.098015 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.097369 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 28/200 | Time: 27.7s | Train Loss: 0.100051 | Vali Loss: 0.087193 | R2: 0.9716 | LR: 9.00e-05
+ No improvement. Early stop counter: 16/500
+  [Batch 10/29] Avg Loss: 0.101589 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.101037 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 29/200 | Time: 27.7s | Train Loss: 0.098689 | Vali Loss: 0.072928 | R2: 0.9745 | LR: 9.00e-05
+ Best model saved at epoch 29 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.099635 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.099128 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 30/200 | Time: 27.5s | Train Loss: 0.100541 | Vali Loss: 0.080713 | R2: 0.9727 | LR: 9.00e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.099132 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.097239 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 31/200 | Time: 27.6s | Train Loss: 0.095872 | Vali Loss: 0.086526 | R2: 0.9712 | LR: 9.00e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.099594 | Elapsed: 8.8s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.100160 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 32/200 | Time: 27.7s | Train Loss: 0.098065 | Vali Loss: 0.075058 | R2: 0.9743 | LR: 9.00e-05
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.095121 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.093457 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 33/200 | Time: 27.7s | Train Loss: 0.093546 | Vali Loss: 0.077964 | R2: 0.9737 | LR: 9.00e-05
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.089664 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.090142 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 34/200 | Time: 27.7s | Train Loss: 0.090484 | Vali Loss: 0.071020 | R2: 0.9745 | LR: 9.00e-05
+ Best model saved at epoch 34 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.092901 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.091829 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 35/200 | Time: 27.5s | Train Loss: 0.091988 | Vali Loss: 0.088810 | R2: 0.9712 | LR: 9.00e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.092451 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.090993 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 36/200 | Time: 27.6s | Train Loss: 0.092132 | Vali Loss: 0.070128 | R2: 0.9759 | LR: 9.00e-05
+ Best model saved at epoch 36 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.093456 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.098313 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 37/200 | Time: 27.5s | Train Loss: 0.098435 | Vali Loss: 0.087271 | R2: 0.9712 | LR: 9.00e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.091843 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.093415 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 38/200 | Time: 27.6s | Train Loss: 0.092501 | Vali Loss: 0.074651 | R2: 0.9744 | LR: 9.00e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.094797 | Elapsed: 8.8s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.095814 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 39/200 | Time: 27.7s | Train Loss: 0.093875 | Vali Loss: 0.083684 | R2: 0.9729 | LR: 9.00e-05
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.098926 | Elapsed: 8.8s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.096015 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 40/200 | Time: 27.7s | Train Loss: 0.093221 | Vali Loss: 0.074388 | R2: 0.9742 | LR: 9.00e-05
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.089727 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.089749 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 41/200 | Time: 27.7s | Train Loss: 0.091692 | Vali Loss: 0.081678 | R2: 0.9727 | LR: 9.00e-05
+ No improvement. Early stop counter: 5/500
+  [Batch 10/29] Avg Loss: 0.095853 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.091943 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 42/200 | Time: 27.7s | Train Loss: 0.091217 | Vali Loss: 0.088334 | R2: 0.9699 | LR: 8.10e-05
+ No improvement. Early stop counter: 6/500
+  [Batch 10/29] Avg Loss: 0.089474 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.088351 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 43/200 | Time: 27.7s | Train Loss: 0.089063 | Vali Loss: 0.069386 | R2: 0.9757 | LR: 8.10e-05
+ Best model saved at epoch 43 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.088245 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.089293 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 44/200 | Time: 27.5s | Train Loss: 0.090162 | Vali Loss: 0.079972 | R2: 0.9726 | LR: 8.10e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.092960 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.093502 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 45/200 | Time: 27.6s | Train Loss: 0.090992 | Vali Loss: 0.069727 | R2: 0.9758 | LR: 8.10e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.088005 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.087967 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 46/200 | Time: 27.7s | Train Loss: 0.086359 | Vali Loss: 0.067545 | R2: 0.9761 | LR: 8.10e-05
+ Best model saved at epoch 46 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.090574 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.089643 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 47/200 | Time: 27.5s | Train Loss: 0.091538 | Vali Loss: 0.073931 | R2: 0.9748 | LR: 8.10e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.087908 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.090219 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 48/200 | Time: 27.6s | Train Loss: 0.089688 | Vali Loss: 0.077179 | R2: 0.9734 | LR: 8.10e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.090533 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.090902 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 49/200 | Time: 27.6s | Train Loss: 0.090368 | Vali Loss: 0.092136 | R2: 0.9703 | LR: 8.10e-05
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.097368 | Elapsed: 8.8s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.097557 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 50/200 | Time: 27.7s | Train Loss: 0.096632 | Vali Loss: 0.078911 | R2: 0.9740 | LR: 8.10e-05
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.092491 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.093677 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 51/200 | Time: 27.7s | Train Loss: 0.091491 | Vali Loss: 0.073284 | R2: 0.9745 | LR: 8.10e-05
+ No improvement. Early stop counter: 5/500
+  [Batch 10/29] Avg Loss: 0.087043 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.089450 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 52/200 | Time: 27.7s | Train Loss: 0.092585 | Vali Loss: 0.078092 | R2: 0.9739 | LR: 8.10e-05
+ No improvement. Early stop counter: 6/500
+  [Batch 10/29] Avg Loss: 0.108800 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.098990 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 53/200 | Time: 27.7s | Train Loss: 0.096343 | Vali Loss: 0.078601 | R2: 0.9744 | LR: 8.10e-05
+ No improvement. Early stop counter: 7/500
+  [Batch 10/29] Avg Loss: 0.090322 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.088989 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 54/200 | Time: 27.8s | Train Loss: 0.088234 | Vali Loss: 0.065692 | R2: 0.9768 | LR: 7.29e-05
+ Best model saved at epoch 54 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.083909 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.083307 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 55/200 | Time: 27.5s | Train Loss: 0.083449 | Vali Loss: 0.066965 | R2: 0.9766 | LR: 7.29e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.085303 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.084573 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 56/200 | Time: 27.6s | Train Loss: 0.083064 | Vali Loss: 0.071785 | R2: 0.9754 | LR: 7.29e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.084593 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.084890 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 57/200 | Time: 27.6s | Train Loss: 0.084701 | Vali Loss: 0.069571 | R2: 0.9760 | LR: 7.29e-05
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.081561 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.080873 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 58/200 | Time: 27.7s | Train Loss: 0.082732 | Vali Loss: 0.068998 | R2: 0.9760 | LR: 7.29e-05
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.086818 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.087629 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 59/200 | Time: 27.7s | Train Loss: 0.085585 | Vali Loss: 0.075731 | R2: 0.9742 | LR: 7.29e-05
+ No improvement. Early stop counter: 5/500
+  [Batch 10/29] Avg Loss: 0.083675 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.084162 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 60/200 | Time: 27.7s | Train Loss: 0.083510 | Vali Loss: 0.071136 | R2: 0.9750 | LR: 7.29e-05
+ No improvement. Early stop counter: 6/500
+  [Batch 10/29] Avg Loss: 0.092225 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.089639 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 61/200 | Time: 27.7s | Train Loss: 0.089982 | Vali Loss: 0.078767 | R2: 0.9738 | LR: 7.29e-05
+ No improvement. Early stop counter: 7/500
+  [Batch 10/29] Avg Loss: 0.093825 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.090779 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 62/200 | Time: 27.8s | Train Loss: 0.088738 | Vali Loss: 0.071387 | R2: 0.9748 | LR: 7.29e-05
+ No improvement. Early stop counter: 8/500
+  [Batch 10/29] Avg Loss: 0.082821 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.085589 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 63/200 | Time: 27.8s | Train Loss: 0.087384 | Vali Loss: 0.074842 | R2: 0.9750 | LR: 7.29e-05
+ No improvement. Early stop counter: 9/500
+  [Batch 10/29] Avg Loss: 0.087915 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.085614 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 64/200 | Time: 27.8s | Train Loss: 0.083929 | Vali Loss: 0.074170 | R2: 0.9751 | LR: 7.29e-05
+ No improvement. Early stop counter: 10/500
+  [Batch 10/29] Avg Loss: 0.084816 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.084398 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 65/200 | Time: 27.8s | Train Loss: 0.084354 | Vali Loss: 0.068985 | R2: 0.9761 | LR: 7.29e-05
+ No improvement. Early stop counter: 11/500
+  [Batch 10/29] Avg Loss: 0.085029 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.082314 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 66/200 | Time: 27.8s | Train Loss: 0.083241 | Vali Loss: 0.070380 | R2: 0.9756 | LR: 6.56e-05
+ No improvement. Early stop counter: 12/500
+  [Batch 10/29] Avg Loss: 0.082009 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.081111 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 67/200 | Time: 27.8s | Train Loss: 0.082742 | Vali Loss: 0.072441 | R2: 0.9751 | LR: 6.56e-05
+ No improvement. Early stop counter: 13/500
+  [Batch 10/29] Avg Loss: 0.080737 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.083997 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 68/200 | Time: 27.8s | Train Loss: 0.081358 | Vali Loss: 0.068647 | R2: 0.9760 | LR: 6.56e-05
+ No improvement. Early stop counter: 14/500
+  [Batch 10/29] Avg Loss: 0.080639 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.080168 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 69/200 | Time: 27.8s | Train Loss: 0.080605 | Vali Loss: 0.066566 | R2: 0.9765 | LR: 6.56e-05
+ No improvement. Early stop counter: 15/500
+  [Batch 10/29] Avg Loss: 0.080418 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.081031 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 70/200 | Time: 27.8s | Train Loss: 0.080736 | Vali Loss: 0.068988 | R2: 0.9761 | LR: 6.56e-05
+ No improvement. Early stop counter: 16/500
+  [Batch 10/29] Avg Loss: 0.084162 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.083653 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 71/200 | Time: 27.8s | Train Loss: 0.083252 | Vali Loss: 0.066119 | R2: 0.9764 | LR: 6.56e-05
+ No improvement. Early stop counter: 17/500
+  [Batch 10/29] Avg Loss: 0.082067 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.081166 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 72/200 | Time: 27.8s | Train Loss: 0.080476 | Vali Loss: 0.064087 | R2: 0.9770 | LR: 6.56e-05
+ Best model saved at epoch 72 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.077514 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.079792 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 73/200 | Time: 27.6s | Train Loss: 0.080145 | Vali Loss: 0.064622 | R2: 0.9768 | LR: 6.56e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.082645 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.080640 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 74/200 | Time: 27.8s | Train Loss: 0.079029 | Vali Loss: 0.066483 | R2: 0.9764 | LR: 6.56e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.083029 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.080996 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 75/200 | Time: 27.9s | Train Loss: 0.079761 | Vali Loss: 0.066429 | R2: 0.9766 | LR: 6.56e-05
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.082649 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.078894 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 76/200 | Time: 27.8s | Train Loss: 0.079417 | Vali Loss: 0.065458 | R2: 0.9767 | LR: 6.56e-05
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.078811 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.080604 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 77/200 | Time: 27.8s | Train Loss: 0.080175 | Vali Loss: 0.080248 | R2: 0.9733 | LR: 6.56e-05
+ No improvement. Early stop counter: 5/500
+  [Batch 10/29] Avg Loss: 0.084840 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.083391 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 78/200 | Time: 27.8s | Train Loss: 0.082115 | Vali Loss: 0.066575 | R2: 0.9766 | LR: 6.56e-05
+ No improvement. Early stop counter: 6/500
+  [Batch 10/29] Avg Loss: 0.086676 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.082130 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 79/200 | Time: 27.8s | Train Loss: 0.082121 | Vali Loss: 0.066364 | R2: 0.9762 | LR: 6.56e-05
+ No improvement. Early stop counter: 7/500
+  [Batch 10/29] Avg Loss: 0.082554 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.081712 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 80/200 | Time: 27.8s | Train Loss: 0.080186 | Vali Loss: 0.072702 | R2: 0.9748 | LR: 6.56e-05
+ No improvement. Early stop counter: 8/500
+  [Batch 10/29] Avg Loss: 0.083099 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.082817 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 81/200 | Time: 27.8s | Train Loss: 0.082524 | Vali Loss: 0.067587 | R2: 0.9767 | LR: 6.56e-05
+ No improvement. Early stop counter: 9/500
+  [Batch 10/29] Avg Loss: 0.082814 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.079699 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 82/200 | Time: 27.8s | Train Loss: 0.080483 | Vali Loss: 0.065506 | R2: 0.9764 | LR: 5.90e-05
+ No improvement. Early stop counter: 10/500
+  [Batch 10/29] Avg Loss: 0.078656 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.083298 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 83/200 | Time: 27.8s | Train Loss: 0.081448 | Vali Loss: 0.069399 | R2: 0.9759 | LR: 5.90e-05
+ No improvement. Early stop counter: 11/500
+  [Batch 10/29] Avg Loss: 0.081203 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.078985 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 84/200 | Time: 27.8s | Train Loss: 0.079762 | Vali Loss: 0.069467 | R2: 0.9757 | LR: 5.90e-05
+ No improvement. Early stop counter: 12/500
+  [Batch 10/29] Avg Loss: 0.082460 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.079891 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 85/200 | Time: 27.8s | Train Loss: 0.078573 | Vali Loss: 0.067879 | R2: 0.9764 | LR: 5.90e-05
+ No improvement. Early stop counter: 13/500
+  [Batch 10/29] Avg Loss: 0.077401 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.078073 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 86/200 | Time: 27.8s | Train Loss: 0.079611 | Vali Loss: 0.068789 | R2: 0.9760 | LR: 5.90e-05
+ No improvement. Early stop counter: 14/500
+  [Batch 10/29] Avg Loss: 0.082108 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.079272 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 87/200 | Time: 27.8s | Train Loss: 0.078852 | Vali Loss: 0.070444 | R2: 0.9755 | LR: 5.90e-05
+ No improvement. Early stop counter: 15/500
+  [Batch 10/29] Avg Loss: 0.080355 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.078009 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 88/200 | Time: 27.8s | Train Loss: 0.079526 | Vali Loss: 0.065155 | R2: 0.9766 | LR: 5.90e-05
+ No improvement. Early stop counter: 16/500
+  [Batch 10/29] Avg Loss: 0.077376 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.079987 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 89/200 | Time: 27.8s | Train Loss: 0.081377 | Vali Loss: 0.070706 | R2: 0.9756 | LR: 5.90e-05
+ No improvement. Early stop counter: 17/500
+  [Batch 10/29] Avg Loss: 0.082419 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.081201 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 90/200 | Time: 27.8s | Train Loss: 0.081369 | Vali Loss: 0.067689 | R2: 0.9757 | LR: 5.90e-05
+ No improvement. Early stop counter: 18/500
+  [Batch 10/29] Avg Loss: 0.080907 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.082792 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 91/200 | Time: 27.9s | Train Loss: 0.084745 | Vali Loss: 0.066312 | R2: 0.9761 | LR: 5.90e-05
+ No improvement. Early stop counter: 19/500
+  [Batch 10/29] Avg Loss: 0.083505 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.083986 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 92/200 | Time: 27.8s | Train Loss: 0.084145 | Vali Loss: 0.082867 | R2: 0.9714 | LR: 5.90e-05
+ No improvement. Early stop counter: 20/500
+  [Batch 10/29] Avg Loss: 0.096449 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.095855 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 93/200 | Time: 27.8s | Train Loss: 0.092847 | Vali Loss: 0.076278 | R2: 0.9741 | LR: 5.31e-05
+ No improvement. Early stop counter: 21/500
+  [Batch 10/29] Avg Loss: 0.090922 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.088394 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 94/200 | Time: 27.8s | Train Loss: 0.086883 | Vali Loss: 0.072629 | R2: 0.9749 | LR: 5.31e-05
+ No improvement. Early stop counter: 22/500
+  [Batch 10/29] Avg Loss: 0.082794 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.081589 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 95/200 | Time: 27.9s | Train Loss: 0.081225 | Vali Loss: 0.065505 | R2: 0.9768 | LR: 5.31e-05
+ No improvement. Early stop counter: 23/500
+  [Batch 10/29] Avg Loss: 0.082280 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.078542 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 96/200 | Time: 27.8s | Train Loss: 0.078665 | Vali Loss: 0.061769 | R2: 0.9773 | LR: 5.31e-05
+ Best model saved at epoch 96 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.075863 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.077252 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 97/200 | Time: 27.6s | Train Loss: 0.078284 | Vali Loss: 0.062841 | R2: 0.9770 | LR: 5.31e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.075294 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.078180 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 98/200 | Time: 27.7s | Train Loss: 0.076896 | Vali Loss: 0.065006 | R2: 0.9767 | LR: 5.31e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.078126 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.078009 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 99/200 | Time: 27.8s | Train Loss: 0.076931 | Vali Loss: 0.065498 | R2: 0.9767 | LR: 5.31e-05
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.079730 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.077870 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 100/200 | Time: 27.8s | Train Loss: 0.078773 | Vali Loss: 0.060628 | R2: 0.9775 | LR: 5.31e-05
+ Best model saved at epoch 100 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.077941 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.078287 | Elapsed: 17.4s | Remaining: 7.8s
+Epoch 101/200 | Time: 27.6s | Train Loss: 0.078741 | Vali Loss: 0.061766 | R2: 0.9772 | LR: 5.31e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.078575 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.081334 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 102/200 | Time: 27.7s | Train Loss: 0.079381 | Vali Loss: 0.062782 | R2: 0.9771 | LR: 5.31e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.080118 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.078680 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 103/200 | Time: 27.8s | Train Loss: 0.077818 | Vali Loss: 0.064438 | R2: 0.9766 | LR: 5.31e-05
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.075007 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.076701 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 104/200 | Time: 27.8s | Train Loss: 0.077477 | Vali Loss: 0.064585 | R2: 0.9767 | LR: 5.31e-05
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.081099 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.079391 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 105/200 | Time: 27.8s | Train Loss: 0.078605 | Vali Loss: 0.060991 | R2: 0.9772 | LR: 5.31e-05
+ No improvement. Early stop counter: 5/500
+  [Batch 10/29] Avg Loss: 0.076521 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.076897 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 106/200 | Time: 27.8s | Train Loss: 0.077878 | Vali Loss: 0.060010 | R2: 0.9772 | LR: 4.78e-05
+ Best model saved at epoch 106 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.078245 | Elapsed: 8.7s | Remaining: 16.5s
+  [Batch 20/29] Avg Loss: 0.076157 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 107/200 | Time: 27.6s | Train Loss: 0.077620 | Vali Loss: 0.062795 | R2: 0.9770 | LR: 4.78e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.082356 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.078795 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 108/200 | Time: 27.7s | Train Loss: 0.077583 | Vali Loss: 0.065551 | R2: 0.9764 | LR: 4.78e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.082562 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.080932 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 109/200 | Time: 27.8s | Train Loss: 0.079019 | Vali Loss: 0.069019 | R2: 0.9759 | LR: 4.78e-05
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.078253 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.078728 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 110/200 | Time: 27.9s | Train Loss: 0.077527 | Vali Loss: 0.064499 | R2: 0.9766 | LR: 4.78e-05
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.079006 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.076517 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 111/200 | Time: 27.9s | Train Loss: 0.076981 | Vali Loss: 0.072373 | R2: 0.9748 | LR: 4.78e-05
+ No improvement. Early stop counter: 5/500
+  [Batch 10/29] Avg Loss: 0.077728 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.076586 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 112/200 | Time: 27.8s | Train Loss: 0.077626 | Vali Loss: 0.064767 | R2: 0.9768 | LR: 4.78e-05
+ No improvement. Early stop counter: 6/500
+  [Batch 10/29] Avg Loss: 0.077419 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.075676 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 113/200 | Time: 27.8s | Train Loss: 0.075241 | Vali Loss: 0.063364 | R2: 0.9770 | LR: 4.78e-05
+ No improvement. Early stop counter: 7/500
+  [Batch 10/29] Avg Loss: 0.074870 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.076368 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 114/200 | Time: 27.9s | Train Loss: 0.075896 | Vali Loss: 0.063729 | R2: 0.9769 | LR: 4.78e-05
+ No improvement. Early stop counter: 8/500
+  [Batch 10/29] Avg Loss: 0.074400 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075368 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 115/200 | Time: 27.9s | Train Loss: 0.076369 | Vali Loss: 0.061912 | R2: 0.9773 | LR: 4.78e-05
+ No improvement. Early stop counter: 9/500
+  [Batch 10/29] Avg Loss: 0.076115 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.076626 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 116/200 | Time: 27.9s | Train Loss: 0.078108 | Vali Loss: 0.064073 | R2: 0.9769 | LR: 4.78e-05
+ No improvement. Early stop counter: 10/500
+  [Batch 10/29] Avg Loss: 0.081593 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.077388 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 117/200 | Time: 27.9s | Train Loss: 0.077108 | Vali Loss: 0.068358 | R2: 0.9758 | LR: 4.78e-05
+ No improvement. Early stop counter: 11/500
+  [Batch 10/29] Avg Loss: 0.081607 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.077680 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 118/200 | Time: 27.9s | Train Loss: 0.078343 | Vali Loss: 0.068362 | R2: 0.9758 | LR: 4.78e-05
+ No improvement. Early stop counter: 12/500
+  [Batch 10/29] Avg Loss: 0.079886 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.083104 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 119/200 | Time: 27.9s | Train Loss: 0.082508 | Vali Loss: 0.066356 | R2: 0.9768 | LR: 4.78e-05
+ No improvement. Early stop counter: 13/500
+  [Batch 10/29] Avg Loss: 0.078374 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.078106 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 120/200 | Time: 27.9s | Train Loss: 0.079010 | Vali Loss: 0.066257 | R2: 0.9767 | LR: 4.78e-05
+ No improvement. Early stop counter: 14/500
+  [Batch 10/29] Avg Loss: 0.077657 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.078164 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 121/200 | Time: 27.9s | Train Loss: 0.078197 | Vali Loss: 0.064442 | R2: 0.9769 | LR: 4.30e-05
+ No improvement. Early stop counter: 15/500
+  [Batch 10/29] Avg Loss: 0.076914 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075570 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 122/200 | Time: 27.9s | Train Loss: 0.076017 | Vali Loss: 0.063719 | R2: 0.9769 | LR: 4.30e-05
+ No improvement. Early stop counter: 16/500
+  [Batch 10/29] Avg Loss: 0.075142 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075634 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 123/200 | Time: 27.9s | Train Loss: 0.076467 | Vali Loss: 0.075089 | R2: 0.9743 | LR: 4.30e-05
+ No improvement. Early stop counter: 17/500
+  [Batch 10/29] Avg Loss: 0.077406 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.077034 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 124/200 | Time: 27.9s | Train Loss: 0.077259 | Vali Loss: 0.069731 | R2: 0.9757 | LR: 4.30e-05
+ No improvement. Early stop counter: 18/500
+  [Batch 10/29] Avg Loss: 0.075733 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.077163 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 125/200 | Time: 27.9s | Train Loss: 0.077364 | Vali Loss: 0.068188 | R2: 0.9762 | LR: 4.30e-05
+ No improvement. Early stop counter: 19/500
+  [Batch 10/29] Avg Loss: 0.075816 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.077422 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 126/200 | Time: 27.9s | Train Loss: 0.078158 | Vali Loss: 0.079803 | R2: 0.9738 | LR: 4.30e-05
+ No improvement. Early stop counter: 20/500
+  [Batch 10/29] Avg Loss: 0.081194 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.080339 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 127/200 | Time: 27.9s | Train Loss: 0.080509 | Vali Loss: 0.082383 | R2: 0.9732 | LR: 4.30e-05
+ No improvement. Early stop counter: 21/500
+  [Batch 10/29] Avg Loss: 0.085987 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.086669 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 128/200 | Time: 27.9s | Train Loss: 0.085273 | Vali Loss: 0.074653 | R2: 0.9750 | LR: 4.30e-05
+ No improvement. Early stop counter: 22/500
+  [Batch 10/29] Avg Loss: 0.080721 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.080919 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 129/200 | Time: 27.9s | Train Loss: 0.080206 | Vali Loss: 0.071132 | R2: 0.9750 | LR: 3.87e-05
+ No improvement. Early stop counter: 23/500
+  [Batch 10/29] Avg Loss: 0.073491 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.076088 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 130/200 | Time: 28.0s | Train Loss: 0.076661 | Vali Loss: 0.062654 | R2: 0.9769 | LR: 3.87e-05
+ No improvement. Early stop counter: 24/500
+  [Batch 10/29] Avg Loss: 0.078513 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.077543 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 131/200 | Time: 28.0s | Train Loss: 0.075220 | Vali Loss: 0.066174 | R2: 0.9766 | LR: 3.87e-05
+ No improvement. Early stop counter: 25/500
+  [Batch 10/29] Avg Loss: 0.078462 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075751 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 132/200 | Time: 28.0s | Train Loss: 0.074827 | Vali Loss: 0.062155 | R2: 0.9770 | LR: 3.87e-05
+ No improvement. Early stop counter: 26/500
+  [Batch 10/29] Avg Loss: 0.075518 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073811 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 133/200 | Time: 28.0s | Train Loss: 0.074638 | Vali Loss: 0.063620 | R2: 0.9769 | LR: 3.87e-05
+ No improvement. Early stop counter: 27/500
+  [Batch 10/29] Avg Loss: 0.073573 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075052 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 134/200 | Time: 28.0s | Train Loss: 0.074053 | Vali Loss: 0.060198 | R2: 0.9775 | LR: 3.87e-05
+ No improvement. Early stop counter: 28/500
+  [Batch 10/29] Avg Loss: 0.072755 | Elapsed: 8.9s | Remaining: 16.9s
+  [Batch 20/29] Avg Loss: 0.074714 | Elapsed: 17.8s | Remaining: 8.0s
+Epoch 135/200 | Time: 28.0s | Train Loss: 0.074531 | Vali Loss: 0.061865 | R2: 0.9772 | LR: 3.87e-05
+ No improvement. Early stop counter: 29/500
+  [Batch 10/29] Avg Loss: 0.073705 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075034 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 136/200 | Time: 27.9s | Train Loss: 0.074928 | Vali Loss: 0.060972 | R2: 0.9774 | LR: 3.87e-05
+ No improvement. Early stop counter: 30/500
+  [Batch 10/29] Avg Loss: 0.074267 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073855 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 137/200 | Time: 27.9s | Train Loss: 0.075853 | Vali Loss: 0.062244 | R2: 0.9770 | LR: 3.87e-05
+ No improvement. Early stop counter: 31/500
+  [Batch 10/29] Avg Loss: 0.070862 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075493 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 138/200 | Time: 27.9s | Train Loss: 0.074610 | Vali Loss: 0.060975 | R2: 0.9772 | LR: 3.87e-05
+ No improvement. Early stop counter: 32/500
+  [Batch 10/29] Avg Loss: 0.073804 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.076521 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 139/200 | Time: 27.9s | Train Loss: 0.075821 | Vali Loss: 0.065999 | R2: 0.9765 | LR: 3.87e-05
+ No improvement. Early stop counter: 33/500
+  [Batch 10/29] Avg Loss: 0.075288 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.076445 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 140/200 | Time: 27.9s | Train Loss: 0.075216 | Vali Loss: 0.060034 | R2: 0.9774 | LR: 3.87e-05
+ No improvement. Early stop counter: 34/500
+  [Batch 10/29] Avg Loss: 0.076280 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075851 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 141/200 | Time: 27.9s | Train Loss: 0.076005 | Vali Loss: 0.062522 | R2: 0.9770 | LR: 3.87e-05
+ No improvement. Early stop counter: 35/500
+  [Batch 10/29] Avg Loss: 0.077537 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075761 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 142/200 | Time: 27.9s | Train Loss: 0.075372 | Vali Loss: 0.064098 | R2: 0.9769 | LR: 3.49e-05
+ No improvement. Early stop counter: 36/500
+  [Batch 10/29] Avg Loss: 0.071757 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.074988 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 143/200 | Time: 27.9s | Train Loss: 0.074849 | Vali Loss: 0.064797 | R2: 0.9767 | LR: 3.49e-05
+ No improvement. Early stop counter: 37/500
+  [Batch 10/29] Avg Loss: 0.073034 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.074910 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 144/200 | Time: 27.9s | Train Loss: 0.074734 | Vali Loss: 0.059715 | R2: 0.9775 | LR: 3.49e-05
+ Best model saved at epoch 144 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
+  [Batch 10/29] Avg Loss: 0.072103 | Elapsed: 8.7s | Remaining: 16.6s
+  [Batch 20/29] Avg Loss: 0.074647 | Elapsed: 17.5s | Remaining: 7.9s
+Epoch 145/200 | Time: 27.7s | Train Loss: 0.075267 | Vali Loss: 0.067118 | R2: 0.9762 | LR: 3.49e-05
+ No improvement. Early stop counter: 1/500
+  [Batch 10/29] Avg Loss: 0.078105 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.076027 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 146/200 | Time: 27.8s | Train Loss: 0.076268 | Vali Loss: 0.065127 | R2: 0.9766 | LR: 3.49e-05
+ No improvement. Early stop counter: 2/500
+  [Batch 10/29] Avg Loss: 0.073196 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.076481 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 147/200 | Time: 27.8s | Train Loss: 0.074838 | Vali Loss: 0.061132 | R2: 0.9773 | LR: 3.49e-05
+ No improvement. Early stop counter: 3/500
+  [Batch 10/29] Avg Loss: 0.074635 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.074737 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 148/200 | Time: 27.9s | Train Loss: 0.073831 | Vali Loss: 0.061867 | R2: 0.9772 | LR: 3.49e-05
+ No improvement. Early stop counter: 4/500
+  [Batch 10/29] Avg Loss: 0.076248 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.074314 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 149/200 | Time: 27.9s | Train Loss: 0.074649 | Vali Loss: 0.060409 | R2: 0.9775 | LR: 3.49e-05
+ No improvement. Early stop counter: 5/500
+  [Batch 10/29] Avg Loss: 0.070065 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073752 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 150/200 | Time: 27.9s | Train Loss: 0.074709 | Vali Loss: 0.063653 | R2: 0.9770 | LR: 3.49e-05
+ No improvement. Early stop counter: 6/500
+  [Batch 10/29] Avg Loss: 0.071644 | Elapsed: 8.8s | Remaining: 16.7s
+  [Batch 20/29] Avg Loss: 0.073601 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 151/200 | Time: 27.9s | Train Loss: 0.074371 | Vali Loss: 0.063731 | R2: 0.9770 | LR: 3.49e-05
+ No improvement. Early stop counter: 7/500
+  [Batch 10/29] Avg Loss: 0.073426 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073403 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 152/200 | Time: 27.9s | Train Loss: 0.075225 | Vali Loss: 0.066324 | R2: 0.9763 | LR: 3.49e-05
+ No improvement. Early stop counter: 8/500
+  [Batch 10/29] Avg Loss: 0.076337 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075351 | Elapsed: 17.6s | Remaining: 7.9s
+Epoch 153/200 | Time: 27.9s | Train Loss: 0.075125 | Vali Loss: 0.063404 | R2: 0.9769 | LR: 3.49e-05
+ No improvement. Early stop counter: 9/500
+  [Batch 10/29] Avg Loss: 0.077028 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.074518 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 154/200 | Time: 27.9s | Train Loss: 0.074779 | Vali Loss: 0.064088 | R2: 0.9768 | LR: 3.49e-05
+ No improvement. Early stop counter: 10/500
+  [Batch 10/29] Avg Loss: 0.076111 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.074681 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 155/200 | Time: 27.9s | Train Loss: 0.075626 | Vali Loss: 0.065280 | R2: 0.9766 | LR: 3.49e-05
+ No improvement. Early stop counter: 11/500
+  [Batch 10/29] Avg Loss: 0.074833 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073517 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 156/200 | Time: 27.9s | Train Loss: 0.075472 | Vali Loss: 0.065846 | R2: 0.9765 | LR: 3.14e-05
+ No improvement. Early stop counter: 12/500
+  [Batch 10/29] Avg Loss: 0.079611 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075159 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 157/200 | Time: 27.9s | Train Loss: 0.075545 | Vali Loss: 0.063219 | R2: 0.9769 | LR: 3.14e-05
+ No improvement. Early stop counter: 13/500
+  [Batch 10/29] Avg Loss: 0.071167 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.071488 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 158/200 | Time: 27.9s | Train Loss: 0.073860 | Vali Loss: 0.062046 | R2: 0.9773 | LR: 3.14e-05
+ No improvement. Early stop counter: 14/500
+  [Batch 10/29] Avg Loss: 0.074358 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073215 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 159/200 | Time: 27.9s | Train Loss: 0.073423 | Vali Loss: 0.062153 | R2: 0.9773 | LR: 3.14e-05
+ No improvement. Early stop counter: 15/500
+  [Batch 10/29] Avg Loss: 0.073271 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073546 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 160/200 | Time: 27.9s | Train Loss: 0.073318 | Vali Loss: 0.063324 | R2: 0.9770 | LR: 3.14e-05
+ No improvement. Early stop counter: 16/500
+  [Batch 10/29] Avg Loss: 0.075729 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.076476 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 161/200 | Time: 27.9s | Train Loss: 0.076772 | Vali Loss: 0.067923 | R2: 0.9759 | LR: 3.14e-05
+ No improvement. Early stop counter: 17/500
+  [Batch 10/29] Avg Loss: 0.079699 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.077168 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 162/200 | Time: 27.9s | Train Loss: 0.077066 | Vali Loss: 0.065890 | R2: 0.9764 | LR: 3.14e-05
+ No improvement. Early stop counter: 18/500
+  [Batch 10/29] Avg Loss: 0.073774 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073915 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 163/200 | Time: 27.9s | Train Loss: 0.075172 | Vali Loss: 0.061880 | R2: 0.9772 | LR: 3.14e-05
+ No improvement. Early stop counter: 19/500
+  [Batch 10/29] Avg Loss: 0.071708 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075362 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 164/200 | Time: 28.0s | Train Loss: 0.073801 | Vali Loss: 0.064551 | R2: 0.9766 | LR: 3.14e-05
+ No improvement. Early stop counter: 20/500
+  [Batch 10/29] Avg Loss: 0.074602 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.074725 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 165/200 | Time: 27.9s | Train Loss: 0.073868 | Vali Loss: 0.066183 | R2: 0.9763 | LR: 3.14e-05
+ No improvement. Early stop counter: 21/500
+  [Batch 10/29] Avg Loss: 0.073221 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073257 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 166/200 | Time: 27.9s | Train Loss: 0.073923 | Vali Loss: 0.063492 | R2: 0.9767 | LR: 3.14e-05
+ No improvement. Early stop counter: 22/500
+  [Batch 10/29] Avg Loss: 0.073619 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072630 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 167/200 | Time: 27.9s | Train Loss: 0.073820 | Vali Loss: 0.063898 | R2: 0.9767 | LR: 3.14e-05
+ No improvement. Early stop counter: 23/500
+  [Batch 10/29] Avg Loss: 0.072980 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073933 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 168/200 | Time: 27.9s | Train Loss: 0.073958 | Vali Loss: 0.061104 | R2: 0.9773 | LR: 2.82e-05
+ No improvement. Early stop counter: 24/500
+  [Batch 10/29] Avg Loss: 0.075324 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073836 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 169/200 | Time: 28.0s | Train Loss: 0.073207 | Vali Loss: 0.063081 | R2: 0.9770 | LR: 2.82e-05
+ No improvement. Early stop counter: 25/500
+  [Batch 10/29] Avg Loss: 0.074498 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073943 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 170/200 | Time: 28.0s | Train Loss: 0.074670 | Vali Loss: 0.063628 | R2: 0.9768 | LR: 2.82e-05
+ No improvement. Early stop counter: 26/500
+  [Batch 10/29] Avg Loss: 0.074083 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073597 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 171/200 | Time: 27.9s | Train Loss: 0.073874 | Vali Loss: 0.062213 | R2: 0.9769 | LR: 2.82e-05
+ No improvement. Early stop counter: 27/500
+  [Batch 10/29] Avg Loss: 0.072916 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072638 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 172/200 | Time: 27.9s | Train Loss: 0.073447 | Vali Loss: 0.061179 | R2: 0.9773 | LR: 2.82e-05
+ No improvement. Early stop counter: 28/500
+  [Batch 10/29] Avg Loss: 0.074527 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072602 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 173/200 | Time: 28.0s | Train Loss: 0.073184 | Vali Loss: 0.060801 | R2: 0.9774 | LR: 2.82e-05
+ No improvement. Early stop counter: 29/500
+  [Batch 10/29] Avg Loss: 0.075803 | Elapsed: 8.9s | Remaining: 16.9s
+  [Batch 20/29] Avg Loss: 0.074397 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 174/200 | Time: 28.0s | Train Loss: 0.073105 | Vali Loss: 0.062629 | R2: 0.9770 | LR: 2.82e-05
+ No improvement. Early stop counter: 30/500
+  [Batch 10/29] Avg Loss: 0.074942 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073577 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 175/200 | Time: 27.9s | Train Loss: 0.072395 | Vali Loss: 0.061104 | R2: 0.9773 | LR: 2.82e-05
+ No improvement. Early stop counter: 31/500
+  [Batch 10/29] Avg Loss: 0.071696 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.071916 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 176/200 | Time: 27.9s | Train Loss: 0.072790 | Vali Loss: 0.061477 | R2: 0.9773 | LR: 2.82e-05
+ No improvement. Early stop counter: 32/500
+  [Batch 10/29] Avg Loss: 0.069700 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072023 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 177/200 | Time: 27.9s | Train Loss: 0.073492 | Vali Loss: 0.063480 | R2: 0.9768 | LR: 2.82e-05
+ No improvement. Early stop counter: 33/500
+  [Batch 10/29] Avg Loss: 0.070577 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073761 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 178/200 | Time: 27.9s | Train Loss: 0.073292 | Vali Loss: 0.064329 | R2: 0.9769 | LR: 2.82e-05
+ No improvement. Early stop counter: 34/500
+  [Batch 10/29] Avg Loss: 0.076943 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.074890 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 179/200 | Time: 27.9s | Train Loss: 0.072561 | Vali Loss: 0.061636 | R2: 0.9771 | LR: 2.82e-05
+ No improvement. Early stop counter: 35/500
+  [Batch 10/29] Avg Loss: 0.072604 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.071696 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 180/200 | Time: 27.9s | Train Loss: 0.073127 | Vali Loss: 0.061455 | R2: 0.9773 | LR: 2.82e-05
+ No improvement. Early stop counter: 36/500
+  [Batch 10/29] Avg Loss: 0.073724 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072006 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 181/200 | Time: 27.9s | Train Loss: 0.072471 | Vali Loss: 0.061571 | R2: 0.9772 | LR: 2.82e-05
+ No improvement. Early stop counter: 37/500
+  [Batch 10/29] Avg Loss: 0.072149 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.075193 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 182/200 | Time: 27.9s | Train Loss: 0.074881 | Vali Loss: 0.064811 | R2: 0.9767 | LR: 2.82e-05
+ No improvement. Early stop counter: 38/500
+  [Batch 10/29] Avg Loss: 0.075422 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073358 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 183/200 | Time: 27.9s | Train Loss: 0.075209 | Vali Loss: 0.066596 | R2: 0.9763 | LR: 2.54e-05
+ No improvement. Early stop counter: 39/500
+  [Batch 10/29] Avg Loss: 0.074821 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.076051 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 184/200 | Time: 27.9s | Train Loss: 0.074285 | Vali Loss: 0.065141 | R2: 0.9767 | LR: 2.54e-05
+ No improvement. Early stop counter: 40/500
+  [Batch 10/29] Avg Loss: 0.073667 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.074839 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 185/200 | Time: 27.9s | Train Loss: 0.072876 | Vali Loss: 0.062198 | R2: 0.9769 | LR: 2.54e-05
+ No improvement. Early stop counter: 41/500
+  [Batch 10/29] Avg Loss: 0.073429 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073213 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 186/200 | Time: 27.9s | Train Loss: 0.072825 | Vali Loss: 0.063467 | R2: 0.9771 | LR: 2.54e-05
+ No improvement. Early stop counter: 42/500
+  [Batch 10/29] Avg Loss: 0.071509 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072848 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 187/200 | Time: 27.9s | Train Loss: 0.073215 | Vali Loss: 0.060651 | R2: 0.9773 | LR: 2.54e-05
+ No improvement. Early stop counter: 43/500
+  [Batch 10/29] Avg Loss: 0.071471 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073901 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 188/200 | Time: 27.9s | Train Loss: 0.073355 | Vali Loss: 0.060890 | R2: 0.9772 | LR: 2.54e-05
+ No improvement. Early stop counter: 44/500
+  [Batch 10/29] Avg Loss: 0.072583 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.071708 | Elapsed: 17.7s | Remaining: 7.9s
+Epoch 189/200 | Time: 27.9s | Train Loss: 0.072335 | Vali Loss: 0.063991 | R2: 0.9769 | LR: 2.54e-05
+ No improvement. Early stop counter: 45/500
+  [Batch 10/29] Avg Loss: 0.073173 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073035 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 190/200 | Time: 27.9s | Train Loss: 0.072156 | Vali Loss: 0.062329 | R2: 0.9771 | LR: 2.54e-05
+ No improvement. Early stop counter: 46/500
+  [Batch 10/29] Avg Loss: 0.076335 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072135 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 191/200 | Time: 27.9s | Train Loss: 0.073788 | Vali Loss: 0.062062 | R2: 0.9771 | LR: 2.54e-05
+ No improvement. Early stop counter: 47/500
+  [Batch 10/29] Avg Loss: 0.075501 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073734 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 192/200 | Time: 27.9s | Train Loss: 0.072095 | Vali Loss: 0.062053 | R2: 0.9771 | LR: 2.54e-05
+ No improvement. Early stop counter: 48/500
+  [Batch 10/29] Avg Loss: 0.069505 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.071725 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 193/200 | Time: 27.9s | Train Loss: 0.072708 | Vali Loss: 0.061086 | R2: 0.9773 | LR: 2.54e-05
+ No improvement. Early stop counter: 49/500
+  [Batch 10/29] Avg Loss: 0.075374 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073165 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 194/200 | Time: 27.9s | Train Loss: 0.072384 | Vali Loss: 0.066696 | R2: 0.9764 | LR: 2.54e-05
+ No improvement. Early stop counter: 50/500
+  [Batch 10/29] Avg Loss: 0.072668 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072961 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 195/200 | Time: 27.9s | Train Loss: 0.073102 | Vali Loss: 0.064288 | R2: 0.9769 | LR: 2.54e-05
+ No improvement. Early stop counter: 51/500
+  [Batch 10/29] Avg Loss: 0.071381 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072636 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 196/200 | Time: 27.9s | Train Loss: 0.073009 | Vali Loss: 0.063729 | R2: 0.9771 | LR: 2.54e-05
+ No improvement. Early stop counter: 52/500
+  [Batch 10/29] Avg Loss: 0.073576 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.072680 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 197/200 | Time: 27.9s | Train Loss: 0.073082 | Vali Loss: 0.064249 | R2: 0.9766 | LR: 2.54e-05
+ No improvement. Early stop counter: 53/500
+  [Batch 10/29] Avg Loss: 0.073337 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073134 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 198/200 | Time: 27.9s | Train Loss: 0.072122 | Vali Loss: 0.060920 | R2: 0.9775 | LR: 2.54e-05
+ No improvement. Early stop counter: 54/500
+  [Batch 10/29] Avg Loss: 0.073979 | Elapsed: 8.9s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.073004 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 199/200 | Time: 27.9s | Train Loss: 0.072077 | Vali Loss: 0.060524 | R2: 0.9776 | LR: 2.54e-05
+ No improvement. Early stop counter: 55/500
+  [Batch 10/29] Avg Loss: 0.069468 | Elapsed: 8.8s | Remaining: 16.8s
+  [Batch 20/29] Avg Loss: 0.071515 | Elapsed: 17.7s | Remaining: 8.0s
+Epoch 200/200 | Time: 27.9s | Train Loss: 0.072104 | Vali Loss: 0.059160 | R2: 0.9776 | LR: 2.54e-05
+ Best model saved at epoch 200 → my_trained_model/Llama_ratio_1.0-2026_June_08_13-34/best_model.pt
